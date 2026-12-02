@@ -38,9 +38,10 @@ My projects are personal initiatives inspired by real-world business challenges.
 - JSON Data Management
 - Git & GitHub
 
+
 ## Featured Projects
 
-### Integrated Operations Workspace — Web Edition
+### 01. Integrated Operations Workspace — Web Edition
 
 An integrated procurement, finance, and fleet management system covering material requests, approval workflows, purchasing, receiving, financial tracking, and operational reporting.
 
@@ -48,31 +49,52 @@ An integrated procurement, finance, and fleet management system covering materia
 
 [View Project Showcase](https://github.com/MidoNabil91/operations-financial-erp-showcase)
 
-### Supplier Quote Comparison Tool
+---
 
-A Python-based tool for comparing supplier quotations, calculating total purchasing costs, and supporting supplier selection decisions.
+### 02. Supplier Quote Comparison Tool
+
+A Python-based decision-support tool for comparing supplier quotations based on total purchasing costs and delivery lead times.
 
 **Technologies:** Python, CLI
 
-### Two-Stage Vendor Evaluation
+[View Repository](https://github.com/MidoNabil91/supplier-quote-comparison)
 
-A structured supplier evaluation tool combining technical assessment and commercial comparison to support procurement decisions.
+---
 
-**Technologies:** Python
-
-### Multi-SKU Inventory Management System
-
-An inventory management application designed to track multiple products, stock movements, and inventory records.
-
-**Technologies:** Python, OOP, JSON
-
-### Integrated Operations Workspace — Desktop Edition
+### 03. Integrated Operations Workspace — Desktop Edition
 
 A standalone application for petty cash management, invoice processing, financial reconciliation, fleet maintenance, and operational reporting.
 
 **Technologies:** Python, CustomTkinter, OpenPyXL, Matplotlib
 
 **Status:** Under active development — SQLite migration and financial management enhancements.
+
+---
+
+### 04. Flower Shop POS & CRM System
+
+A desktop business application for custom floral orders, customer management, flexible discounts, PDF invoicing, and automated sales reporting.
+
+**Technologies:** Python, Desktop GUI, PDF & Excel Automation
+
+[View Project Showcase](https://github.com/MidoNabil91/Flower-Shop-POS-CRM-System)
+
+---
+
+### 05. Python Learning & Business Automation Projects
+
+A collection of practical Python projects and exercises focused on procurement, supply chain logic, modular programming, and business process automation.
+
+Selected projects include:
+
+- Two-Stage Vendor Evaluation
+- Multi-SKU Inventory Management
+- Procurement & Supply Chain Exercises
+
+**Technologies:** Python, OOP, JSON
+
+[Explore Repository](https://github.com/MidoNabil91/Python-Beginner-Projects)
+
 
 ## Currently Learning
 
