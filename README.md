@@ -1,7 +1,7 @@
 
 # Mohamed Nabel Abdeldayem
 
-### Procurement & Operations Professional | Business Process Automation | Python & MIS
+## Procurement & Operations Professional | Business Process Automation | Python & MIS
 
 ## About Me
 
@@ -38,7 +38,6 @@ My projects are personal initiatives inspired by real-world business challenges.
 - JSON Data Management
 - Git & GitHub
 
-
 ## Featured Projects
 
 ### 01. Integrated Operations Workspace — Web Edition
@@ -47,7 +46,7 @@ An integrated procurement, finance, and fleet management system covering materia
 
 **Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript, OpenPyXL
 
-[View Project Showcase](https://github.com/MidoNabil91/operations-financial-erp-showcase)
+[View Project Showcase](https://github.com/mohamednabel91/operations-financial-erp-showcase)
 
 ---
 
@@ -59,33 +58,61 @@ A Python and SQLite desktop application for petty cash management, procurement e
 
 **Latest release:** V4.0.0 — SQLite Edition
 
-[View Project Showcase](https://github.com/MidoNabil91/integrated-operations-workspace-desktop)
+[View Project Showcase](https://github.com/mohamednabel91/integrated-operations-workspace-desktop)
 
-[Release Notes](https://github.com/MidoNabil91/integrated-operations-workspace-desktop/releases/tag/v4.0.0)
+[Release Notes](https://github.com/mohamednabel91/integrated-operations-workspace-desktop/releases/tag/v4.0.0)
 
 ---
 
-### 03. Supplier Quote Comparison Tool
+### 03. QR Studio – Desktop QR Code Toolkit
+
+An open-source Python desktop application for generating,
+customizing, and scanning QR codes, with Excel batch
+processing and command-line support.
+
+**Key Features:**
+
+- Multiple QR code types and custom branding
+- PNG and SVG export
+- QR code scanning from images
+- Excel batch generation
+- Command-line interface (CLI)
+- Offline processing
+- Standalone Windows executable
+- Automated testing and GitHub Actions CI
+
+**Technologies:** Python, PySide6, OpenCV, OpenPyXL, PyInstaller
+
+**Latest Release:** V1.0.0
+
+**License:** MIT
+
+[View Repository](https://github.com/mohamednabel91/qr-studio) |
+[Download Windows Release](https://github.com/mohamednabel91/qr-studio/releases/tag/v1.0.0)
+
+---
+
+### 04. Supplier Quote Comparison Tool
 
 A Python-based decision-support tool for comparing supplier quotations based on total purchasing costs and delivery lead times.
 
 **Technologies:** Python, CLI
 
-[View Repository](https://github.com/MidoNabil91/supplier-quote-comparison)
+[View Repository](https://github.com/mohamednabel91/supplier-quote-comparison)
 
 ---
 
-### 04. Flower Shop POS & CRM System
+### 05. Flower Shop POS & CRM System
 
 A desktop business application for custom floral orders, customer management, flexible discounts, PDF invoicing, and automated sales reporting.
 
 **Technologies:** Python, Desktop GUI, PDF & Excel Automation
 
-[View Project Showcase](https://github.com/MidoNabil91/Flower-Shop-POS-CRM-System)
+[View Project Showcase](https://github.com/mohamednabel91/Flower-Shop-POS-CRM-System)
 
 ---
 
-### 05. Python Learning & Business Automation Projects
+### 06. Python Learning & Business Automation Projects
 
 A collection of practical Python projects and exercises focused on procurement, supply chain logic, modular programming, and business process automation.
 
@@ -97,8 +124,7 @@ Selected projects include:
 
 **Technologies:** Python, OOP, JSON
 
-[Explore Repository](https://github.com/MidoNabil91/Python-Beginner-Projects)
-
+[Explore Repository](https://github.com/mohamednabel91/Python-Beginner-Projects)
 
 ## Currently Learning
 
