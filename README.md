@@ -51,23 +51,27 @@ An integrated procurement, finance, and fleet management system covering materia
 
 ---
 
-### 02. Supplier Quote Comparison Tool
+### 02. Integrated Operations Workspace — Desktop Edition
+
+A Python and SQLite desktop application for petty cash management, procurement expense tracking, invoice processing, fleet maintenance, financial reconciliation, and automated Excel reporting.
+
+**Technologies:** Python, SQLite, CustomTkinter, OpenPyXL, Matplotlib
+
+**Latest release:** V4.0.0 — SQLite Edition
+
+[View Project Showcase](https://github.com/MidoNabil91/integrated-operations-workspace-desktop)
+
+[Release Notes](https://github.com/MidoNabil91/integrated-operations-workspace-desktop/releases/tag/v4.0.0)
+
+---
+
+### 03. Supplier Quote Comparison Tool
 
 A Python-based decision-support tool for comparing supplier quotations based on total purchasing costs and delivery lead times.
 
 **Technologies:** Python, CLI
 
 [View Repository](https://github.com/MidoNabil91/supplier-quote-comparison)
-
----
-
-### 03. Integrated Operations Workspace — Desktop Edition
-
-A standalone application for petty cash management, invoice processing, financial reconciliation, fleet maintenance, and operational reporting.
-
-**Technologies:** Python, CustomTkinter, OpenPyXL, Matplotlib
-
-**Status:** Under active development — SQLite migration and financial management enhancements.
 
 ---
 
