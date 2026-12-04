@@ -35,6 +35,7 @@ My projects are personal initiatives inspired by real-world business challenges.
 - Flask & SQLite
 - CustomTkinter & Tkinter
 - OpenPyXL & Excel Automation
+- Testing with pytest & Code Quality with Ruff
 - JSON Data Management
 - Git & GitHub
 
@@ -94,11 +95,23 @@ processing and command-line support.
 
 ### 04. Supplier Quote Comparison Tool
 
-A Python-based decision-support tool for comparing supplier quotations based on total purchasing costs and delivery lead times.
+A Python procurement tool that compares supplier quotations by total landed cost and delivery lead time, then ranks the suppliers and shows the potential savings.
 
-**Technologies:** Python, CLI
+**Key Features:**
 
-[View Repository](https://github.com/mohamednabel91/supplier-quote-comparison)
+- Total landed cost per supplier (unit price × quantity + delivery)
+- Supplier ranking, cheapest and fastest options, and savings vs. the highest quote
+- Excel import: the tool creates a quote template, you fill it in, and it reads it back
+- Row-by-row validation with errors reported by row number
+- Excel report export with live formulas
+- Automated tests
+
+**Technologies:** Python, OpenPyXL, pytest, CLI
+
+**Latest Release:** V1.4.0 — Excel Import
+
+[View Repository](https://github.com/mohamednabel91/supplier-quote-comparison) |
+[Release Notes](https://github.com/mohamednabel91/supplier-quote-comparison/releases/tag/v1.4.0)
 
 ---
 
@@ -125,6 +138,10 @@ Selected projects include:
 **Technologies:** Python, OOP, JSON
 
 [Explore Repository](https://github.com/mohamednabel91/Python-Beginner-Projects)
+
+Smaller terminal games and tools are collected in **Python Practice Lab**: Hangman, a secure Password Generator with unit tests, Rock-Paper-Scissors, and a To-Do List with JSON storage.
+
+[Explore Practice Lab](https://github.com/mohamednabel91/python-practice-lab)
 
 ## Currently Learning
 
