@@ -1,7 +1,7 @@
 
 # Mohamed Nabel Abdeldayem
 
-## Procurement & Operations Professional | Business Process Automation | Python & MIS
+## Procurement & Operations Professional | Oil & Gas | Business Process Automation | Python & MIS
 
 ## About Me
 
@@ -25,15 +25,19 @@ My projects are personal initiatives inspired by real-world business challenges.
 ## Technical Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![OpenPyXL](https://img.shields.io/badge/OpenPyXL-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 - Python Fundamentals & OOP
 - Flask & SQLite
-- CustomTkinter & Tkinter
+- PySide6 (Qt), CustomTkinter & Tkinter
 - OpenPyXL & Excel Automation
 - Testing with pytest & Code Quality with Ruff
 - JSON Data Management
@@ -55,13 +59,14 @@ An integrated procurement, finance, and fleet management system covering materia
 
 A Python and SQLite desktop application for petty cash management, procurement expense tracking, invoice processing, fleet maintenance, financial reconciliation, and automated Excel reporting.
 
-**Technologies:** Python, SQLite, CustomTkinter, OpenPyXL, Matplotlib
+Version 4.1.1 moves the app to a new Qt interface with a compiled Windows build, and a free demo is available to download and try.
 
-**Latest release:** V4.0.0 — SQLite Edition
+**Technologies:** Python, PySide6 (Qt 6), SQLite, OpenPyXL, Nuitka, Inno Setup
 
-[View Project Showcase](https://github.com/mohamednabel91/integrated-operations-workspace-desktop)
+**Latest Release:** V4.1.1 — Qt Edition, free demo
 
-[Release Notes](https://github.com/mohamednabel91/integrated-operations-workspace-desktop/releases/tag/v4.0.0)
+[View Project Showcase](https://github.com/mohamednabel91/integrated-operations-workspace-desktop) |
+[Download Demo](https://github.com/mohamednabel91/integrated-operations-workspace-desktop/releases/tag/v4.1.1)
 
 ---
 
@@ -78,18 +83,19 @@ processing and command-line support.
 - QR code scanning from images
 - Excel batch generation
 - Command-line interface (CLI)
+- Read-back check that decodes each QR code before export
 - Offline processing
 - Standalone Windows executable
 - Automated testing and GitHub Actions CI
 
 **Technologies:** Python, PySide6, OpenCV, OpenPyXL, PyInstaller
 
-**Latest Release:** V1.0.0
+**Latest Release:** V1.1.0 — Export Read-back Check
 
 **License:** MIT
 
 [View Repository](https://github.com/mohamednabel91/qr-studio) |
-[Download Windows Release](https://github.com/mohamednabel91/qr-studio/releases/tag/v1.0.0)
+[Download Windows Release](https://github.com/mohamednabel91/qr-studio/releases/tag/v1.1.0)
 
 ---
 
@@ -146,6 +152,7 @@ Smaller terminal games and tools are collected in **Python Practice Lab**: Hangm
 ## Currently Learning
 
 - Advanced Python Development
+- Debugging & Test-Driven Development
 - Database Design & SQL
 - Software Architecture
 - Business Application Development
