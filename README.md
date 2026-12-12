@@ -33,6 +33,8 @@ My projects are personal initiatives inspired by real-world business challenges.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 - Python Fundamentals & OOP
@@ -41,7 +43,7 @@ My projects are personal initiatives inspired by real-world business challenges.
 - OpenPyXL & Excel Automation
 - Testing with pytest & Code Quality with Ruff
 - JSON Data Management
-- Git & GitHub
+- Git & GitHub, including GitHub Actions workflows
 
 ## Featured Projects
 
@@ -101,27 +103,43 @@ processing and command-line support.
 
 ### 04. Supplier Quote Comparison Tool
 
-A Python procurement tool that compares supplier quotations by total landed cost and delivery lead time, then ranks the suppliers and shows the potential savings.
+A Python procurement tool that compares supplier quotations by total landed cost and delivery lead time, ranks the suppliers, and shows the potential savings.
 
 **Key Features:**
 
 - Total landed cost per supplier (unit price × quantity + delivery)
+- Quotes in any currency, compared in KWD
+- Weighted scoring by request priority: Normal (70% price, 30% lead time), Urgent (40/60), or custom weights
+- Eligibility filters: expired quotes and quotes over the maximum lead time are left out before ranking, with a report of who was excluded and why
 - Supplier ranking, cheapest and fastest options, and savings vs. the highest quote
-- Excel import: the tool creates a quote template, you fill it in, and it reads it back
-- Row-by-row validation with errors reported by row number
+- Excel import: the tool creates a quote template, you fill it in, and it reads it back, with row-by-row validation
 - Excel report export with live formulas
-- Automated tests
+- Automated tests, with Ruff and pytest running on Windows and Ubuntu through GitHub Actions
 
-**Technologies:** Python, OpenPyXL, pytest, CLI
+**Technologies:** Python, OpenPyXL, pytest, Ruff, GitHub Actions, CLI
 
-**Latest Release:** V1.4.0 — Excel Import
+**Latest Release:** V1.7.2: code split into a `src` package, behavior unchanged
 
 [View Repository](https://github.com/mohamednabel91/supplier-quote-comparison) |
-[Release Notes](https://github.com/mohamednabel91/supplier-quote-comparison/releases/tag/v1.4.0)
+[Release Notes](https://github.com/mohamednabel91/supplier-quote-comparison/releases/tag/v1.7.2)
 
 ---
 
-### 05. Flower Shop POS & CRM System
+### 05. Password Studio
+
+A free, open-source desktop password generator with a clean Qt interface. Passwords are copied to the clipboard and cleared from it automatically, and the Recent list is kept in memory only.
+
+**Technologies:** Python, PySide6 (Qt 6), Nuitka
+
+**Latest Release:** V1.0.0, Windows download with SHA-256 checksums
+**License:** MIT
+
+[View Repository](https://github.com/mohamednabel91/password-studio) |
+[Download Windows Release](https://github.com/mohamednabel91/password-studio/releases/tag/v1.0.0)
+
+---
+
+### 06. Flower Shop POS & CRM System
 
 A desktop business application for custom floral orders, customer management, flexible discounts, PDF invoicing, and automated sales reporting.
 
@@ -131,7 +149,7 @@ A desktop business application for custom floral orders, customer management, fl
 
 ---
 
-### 06. Python Learning & Business Automation Projects
+### 07. Python Learning & Business Automation Projects
 
 A collection of practical Python projects and exercises focused on procurement, supply chain logic, modular programming, and business process automation.
 
@@ -148,6 +166,18 @@ Selected projects include:
 Smaller terminal games and tools are collected in **Python Practice Lab**: Hangman, a secure Password Generator with unit tests, Rock-Paper-Scissors, and a To-Do List with JSON storage.
 
 [Explore Practice Lab](https://github.com/mohamednabel91/python-practice-lab)
+
+## Open Source Contributions
+
+Six pull requests merged into the [connabyss](https://github.com/connabyss) projects, mostly small GitHub Actions robots written in Python, each with an off switch and offline tests.
+
+- [Dependency license check](https://github.com/connabyss/bite/pull/455) (bite): checks the license of every installed package against an allowed list, fails on a disallowed one, and writes a shields.io badge file.
+- [Tech-debt scout](https://github.com/connabyss/bite/pull/413) (bite): finds the longest function with `ast` and files an issue for it. A [follow-up](https://github.com/connabyss/bite/pull/417) makes it skip functions whose issue was closed recently.
+- [Flaky-test hunter](https://github.com/connabyss/trawl/pull/166) (trawl): runs the suite three times each night and files one starter issue per flaky test.
+- [`trawl run --trace`](https://github.com/connabyss/trawl/pull/160) (trawl): shows the stack after every word.
+- [Machine Room fix](https://github.com/connabyss/connabyss/pull/88): a run GitHub never gave a machine is no longer reported as a broken robot.
+
+I also found and reported a Windows virtual-environment bug in Bite ([#446](https://github.com/connabyss/bite/issues/446)), which the maintainer fixed.
 
 ## Currently Learning
 
