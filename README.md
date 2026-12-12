@@ -132,6 +132,7 @@ A free, open-source desktop password generator with a clean Qt interface. Passwo
 **Technologies:** Python, PySide6 (Qt 6), Nuitka
 
 **Latest Release:** V1.0.0, Windows download with SHA-256 checksums
+
 **License:** MIT
 
 [View Repository](https://github.com/mohamednabel91/password-studio) |
