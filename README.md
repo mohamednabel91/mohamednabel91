@@ -11,6 +11,8 @@ I combine practical business experience with Python development to build solutio
 
 My projects are personal initiatives inspired by real-world business challenges.
 
+Portfolio website: [mohamed-nabel.pages.dev](https://mohamed-nabel.pages.dev/)
+
 ## Professional Expertise
 
 - Procurement & Local Sourcing
@@ -32,6 +34,7 @@ My projects are personal initiatives inspired by real-world business challenges.
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
@@ -142,9 +145,13 @@ A free, open-source desktop password generator with a clean Qt interface. Passwo
 
 ### 06. Flower Shop POS & CRM System
 
-A desktop business application for custom floral orders, customer management, flexible discounts, PDF invoicing, and automated sales reporting.
+A desktop business application for a made-to-order flower shop: custom floral orders, customer history, one-click reorder, flexible discounts, PDF invoices, and daily and monthly Excel summaries, with a light and a dark theme.
+
+The source code is private. The repository is a showcase with screenshots and demo data.
 
 **Technologies:** Python, Desktop GUI, PDF & Excel Automation
+
+**Latest Release:** v3.1.0
 
 [View Project Showcase](https://github.com/mohamednabel91/Flower-Shop-POS-CRM-System)
 
@@ -170,8 +177,10 @@ Smaller terminal games and tools are collected in **Python Practice Lab**: Hangm
 
 ## Open Source Contributions
 
-Six pull requests merged into the [connabyss](https://github.com/connabyss) projects, mostly small GitHub Actions robots written in Python, each with an off switch and offline tests.
+Nine pull requests merged into the [connabyss](https://github.com/connabyss) projects, mostly small GitHub Actions robots written in Python, each with an off switch and offline tests.
 
+- [Backup bundles](https://github.com/connabyss/bite/pull/458) (bite): bundles bite, trawl and past-forever every week and checks each bundle by restoring it.
+- [Restore drill](https://github.com/connabyss/bite/pull/462) (bite): every quarter, restores the newest bundles, runs `git fsck` and runs each repo's own tests. A [follow-up](https://github.com/connabyss/bite/pull/466) runs those tests with the scratch virtualenv first on `PATH`.
 - [Dependency license check](https://github.com/connabyss/bite/pull/455) (bite): checks the license of every installed package against an allowed list, fails on a disallowed one, and writes a shields.io badge file.
 - [Tech-debt scout](https://github.com/connabyss/bite/pull/413) (bite): finds the longest function with `ast` and files an issue for it. A [follow-up](https://github.com/connabyss/bite/pull/417) makes it skip functions whose issue was closed recently.
 - [Flaky-test hunter](https://github.com/connabyss/trawl/pull/166) (trawl): runs the suite three times each night and files one starter issue per flaky test.
