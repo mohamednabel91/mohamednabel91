@@ -108,8 +108,11 @@ processing and command-line support.
 
 A Python procurement tool that compares supplier quotations by total landed cost and delivery lead time, ranks the suppliers, and shows the potential savings.
 
+Version 1.8.0 adds a desktop app that walks through quotes, conditions and results in three steps. The terminal tool still works the same way.
+
 **Key Features:**
 
+- Desktop app with a three-step flow and Light and Dark themes
 - Total landed cost per supplier (unit price × quantity + delivery)
 - Quotes in any currency, compared in KWD
 - Weighted scoring by request priority: Normal (70% price, 30% lead time), Urgent (40/60), or custom weights
@@ -119,12 +122,12 @@ A Python procurement tool that compares supplier quotations by total landed cost
 - Excel report export with live formulas
 - Automated tests, with Ruff and pytest running on Windows and Ubuntu through GitHub Actions
 
-**Technologies:** Python, OpenPyXL, pytest, Ruff, GitHub Actions, CLI
+**Technologies:** Python, PySide6 (Qt 6), OpenPyXL, pytest, Ruff, GitHub Actions, CLI
 
-**Latest Release:** V1.7.2: code split into a `src` package, behavior unchanged
+**Latest Release:** V1.8.0: Desktop App
 
 [View Repository](https://github.com/mohamednabel91/supplier-quote-comparison) |
-[Release Notes](https://github.com/mohamednabel91/supplier-quote-comparison/releases/tag/v1.7.2)
+[Release Notes](https://github.com/mohamednabel91/supplier-quote-comparison/releases/tag/v1.8.0)
 
 ---
 
