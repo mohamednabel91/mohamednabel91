@@ -180,8 +180,10 @@ Smaller terminal games and tools are collected in **Python Practice Lab**: Hangm
 
 ## Open Source Contributions
 
-Ten pull requests merged into the [connabyss](https://github.com/connabyss) projects, mostly small GitHub Actions robots written in Python, each with an off switch and offline tests.
+Twelve pull requests merged into the [connabyss](https://github.com/connabyss) projects, mostly small GitHub Actions robots written in Python, each with an off switch and offline tests.
 
+- [Rival watch](https://github.com/connabyss/bite/pull/498) (bite): a weekly robot that checks the latest release of four mutation-testing tools (mutmut, Cosmic Ray, StrykerJS and PIT) and keeps the result on its own branch.
+- [Asset librarian](https://github.com/connabyss/bite/pull/497) (bite): keeps one list of every asset with its source and license, builds `CREDITS.md` from it, and fails a check when the list is stale or an asset is missing.
 - [Contributor scout](https://github.com/connabyss/bite/pull/477) (bite): a weekly robot that counts which languages the people around the three repos write in, so the starter shelf can offer matching tasks.
 - [Backup bundles](https://github.com/connabyss/bite/pull/458) (bite): bundles bite, trawl and past-forever every week and checks each bundle by restoring it.
 - [Restore drill](https://github.com/connabyss/bite/pull/462) (bite): every quarter, restores the newest bundles, runs `git fsck` and runs each repo's own tests. A [follow-up](https://github.com/connabyss/bite/pull/466) runs those tests with the scratch virtualenv first on `PATH`.
