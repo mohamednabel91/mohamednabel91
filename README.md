@@ -56,6 +56,8 @@ An integrated procurement, finance, and fleet management system covering materia
 
 **Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript, OpenPyXL
 
+**Current Version:** V3.8.0 — Slate & Khaki interface
+
 [View Project Showcase](https://github.com/mohamednabel91/operations-financial-erp-showcase)
 
 ---
@@ -154,7 +156,7 @@ The source code is private. The repository is a showcase with screenshots and de
 
 **Technologies:** Python, Desktop GUI, PDF & Excel Automation
 
-**Latest Release:** v3.1.0
+**Current Version:** v3.1.0
 
 [View Project Showcase](https://github.com/mohamednabel91/Flower-Shop-POS-CRM-System)
 
