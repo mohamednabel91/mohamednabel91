@@ -91,18 +91,19 @@ processing and command-line support.
 - Excel batch generation
 - Command-line interface (CLI)
 - Read-back check that decodes each QR code before export
+- Style presets: save colors, resolution and logo, and reuse them with one click
 - Offline processing
 - Standalone Windows executable
 - Automated testing and GitHub Actions CI
 
 **Technologies:** Python, PySide6, OpenCV, OpenPyXL, PyInstaller
 
-**Latest Release:** V1.1.0 — Export Read-back Check
+**Latest Release:** V1.2.0 — Style Presets
 
 **License:** MIT
 
 [View Repository](https://github.com/mohamednabel91/qr-studio) |
-[Download Windows Release](https://github.com/mohamednabel91/qr-studio/releases/tag/v1.1.0)
+[Download Windows Release](https://github.com/mohamednabel91/qr-studio/releases/tag/v1.2.0)
 
 ---
 
@@ -110,7 +111,7 @@ processing and command-line support.
 
 A Python procurement tool that compares supplier quotations by total landed cost and delivery lead time, ranks the suppliers, and shows the potential savings.
 
-Version 1.8.0 adds a desktop app that walks through quotes, conditions and results in three steps. The terminal tool still works the same way.
+Version 1.8.0 added a desktop app that walks through quotes, conditions and results in three steps, and version 1.9.0 adds a one-page PDF report ready to send for approval. The terminal tool still works the same way.
 
 **Key Features:**
 
@@ -122,29 +123,30 @@ Version 1.8.0 adds a desktop app that walks through quotes, conditions and resul
 - Supplier ranking, cheapest and fastest options, and savings vs. the highest quote
 - Excel import: the tool creates a quote template, you fill it in, and it reads it back, with row-by-row validation
 - Excel report export with live formulas
+- PDF report: conditions, summary, ranking, excluded offers with their reasons, and exchange rates on one page, with Arabic supplier names supported
 - Automated tests, with Ruff and pytest running on Windows and Ubuntu through GitHub Actions
 
-**Technologies:** Python, PySide6 (Qt 6), OpenPyXL, pytest, Ruff, GitHub Actions, CLI
+**Technologies:** Python, PySide6 (Qt 6), OpenPyXL, fpdf2, pytest, Ruff, GitHub Actions, CLI
 
-**Latest Release:** V1.8.0: Desktop App
+**Latest Release:** V1.9.0: PDF Report
 
 [View Repository](https://github.com/mohamednabel91/supplier-quote-comparison) |
-[Release Notes](https://github.com/mohamednabel91/supplier-quote-comparison/releases/tag/v1.8.0)
+[Release Notes](https://github.com/mohamednabel91/supplier-quote-comparison/releases/tag/v1.9.0)
 
 ---
 
 ### 05. Password Studio
 
-A free, open-source desktop password generator with a clean Qt interface. Passwords are copied to the clipboard and cleared from it automatically, and the Recent list is kept in memory only.
+A free, open-source desktop password generator with a clean Qt interface. It makes random passwords or passphrases of 4 to 10 random words. Passwords are copied to the clipboard and cleared from it automatically, and the Recent list is kept in memory only.
 
 **Technologies:** Python, PySide6 (Qt 6), Nuitka
 
-**Latest Release:** V1.0.0, Windows download with SHA-256 checksums
+**Latest Release:** V1.2.0: Passphrase Mode, Windows download with SHA-256 checksums
 
 **License:** MIT
 
 [View Repository](https://github.com/mohamednabel91/password-studio) |
-[Download Windows Release](https://github.com/mohamednabel91/password-studio/releases/tag/v1.0.0)
+[Download Windows Release](https://github.com/mohamednabel91/password-studio/releases/tag/v1.2.0)
 
 ---
 
