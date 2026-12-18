@@ -184,20 +184,22 @@ Smaller terminal games and tools are collected in **Python Practice Lab**: Hangm
 
 ## Open Source Contributions
 
-Twelve pull requests merged into the [connabyss](https://github.com/connabyss) projects, mostly small GitHub Actions robots written in Python, each with an off switch and offline tests.
+Twelve pull requests merged into the Bite and Trawl developer-tools projects, mostly small GitHub Actions robots written in Python, each with an off switch and offline tests. The upstream repositories are currently unavailable on GitHub, so the merged code is kept in my fork: [mohamednabel91/bite](https://github.com/mohamednabel91/bite).
 
-- [Rival watch](https://github.com/connabyss/bite/pull/498) (bite): a weekly robot that checks the latest release of four mutation-testing tools (mutmut, Cosmic Ray, StrykerJS and PIT) and keeps the result on its own branch.
-- [Asset librarian](https://github.com/connabyss/bite/pull/497) (bite): keeps one list of every asset with its source and license, builds `CREDITS.md` from it, and fails a check when the list is stale or an asset is missing.
-- [Contributor scout](https://github.com/connabyss/bite/pull/477) (bite): a weekly robot that counts which languages the people around the three repos write in, so the starter shelf can offer matching tasks.
-- [Backup bundles](https://github.com/connabyss/bite/pull/458) (bite): bundles bite, trawl and past-forever every week and checks each bundle by restoring it.
-- [Restore drill](https://github.com/connabyss/bite/pull/462) (bite): every quarter, restores the newest bundles, runs `git fsck` and runs each repo's own tests. A [follow-up](https://github.com/connabyss/bite/pull/466) runs those tests with the scratch virtualenv first on `PATH`.
-- [Dependency license check](https://github.com/connabyss/bite/pull/455) (bite): checks the license of every installed package against an allowed list, fails on a disallowed one, and writes a shields.io badge file.
-- [Tech-debt scout](https://github.com/connabyss/bite/pull/413) (bite): finds the longest function with `ast` and files an issue for it. A [follow-up](https://github.com/connabyss/bite/pull/417) makes it skip functions whose issue was closed recently.
-- [Flaky-test hunter](https://github.com/connabyss/trawl/pull/166) (trawl): runs the suite three times each night and files one starter issue per flaky test.
-- [`trawl run --trace`](https://github.com/connabyss/trawl/pull/160) (trawl): shows the stack after every word.
-- [Machine Room fix](https://github.com/connabyss/connabyss/pull/88): a run GitHub never gave a machine is no longer reported as a broken robot.
+- Rival watch (bite): a weekly robot that checks the latest release of four mutation-testing tools (mutmut, Cosmic Ray, StrykerJS and PIT) and keeps the result on its own branch.
+- Asset librarian (bite): keeps one list of every asset with its source and license, builds `CREDITS.md` from it, and fails a check when the list is stale or an asset is missing.
+- Contributor scout (bite): a weekly robot that counts which languages the people around the three repos write in, so the starter shelf can offer matching tasks.
+- Backup bundles (bite): bundles bite, trawl and past-forever every week and checks each bundle by restoring it.
+- Restore drill (bite): every quarter, restores the newest bundles, runs `git fsck` and runs each repo's own tests. A follow-up runs those tests with the scratch virtualenv first on `PATH`.
+- Dependency license check (bite): checks the license of every installed package against an allowed list, fails on a disallowed one, and writes a shields.io badge file.
+- Tech-debt scout (bite): finds the longest function with `ast` and files an issue for it. A follow-up makes it skip functions whose issue was closed recently.
+- Flaky-test hunter (trawl): runs the suite three times each night and files one starter issue per flaky test.
+- `trawl run --trace` (trawl): shows the stack after every word.
+- Machine Room fix: a run GitHub never gave a machine is no longer reported as a broken robot.
 
-I also found and reported a Windows virtual-environment bug in Bite ([#446](https://github.com/connabyss/bite/issues/446)), which the maintainer fixed.
+I also found and reported a Windows virtual-environment bug in Bite, which the maintainer fixed.
+
+I'm now contributing to [everything-claude-codex](https://github.com/saksham10arora-dotcom/everything-claude-codex) and fpdf2.
 
 ## Currently Learning
 
