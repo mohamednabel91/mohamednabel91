@@ -111,7 +111,7 @@ processing and command-line support.
 
 A Python procurement tool that compares supplier quotations by total landed cost and delivery lead time, ranks the suppliers, and shows the potential savings.
 
-Version 1.8.0 added a desktop app that walks through quotes, conditions and results in three steps, and version 1.9.0 adds a one-page PDF report ready to send for approval. The terminal tool still works the same way.
+Version 1.8.0 added a desktop app that walks through quotes, conditions and results in three steps, version 1.9.0 added a PDF report ready to send for approval, and version 1.10.0 adds a commercial comparison matrix for payment terms, Incoterms and warranty. The terminal tool still works the same way.
 
 **Key Features:**
 
@@ -123,15 +123,16 @@ Version 1.8.0 added a desktop app that walks through quotes, conditions and resu
 - Supplier ranking, cheapest and fastest options, and savings vs. the highest quote
 - Excel import: the tool creates a quote template, you fill it in, and it reads it back, with row-by-row validation
 - Excel report export with live formulas
+- Commercial comparison matrix: payment terms, delivery terms (Incoterms), warranty and notes for every offer, with its own Excel export
 - PDF report: conditions, summary, ranking, excluded offers with their reasons, and exchange rates on one page, with Arabic supplier names supported
 - Automated tests, with Ruff and pytest running on Windows and Ubuntu through GitHub Actions
 
 **Technologies:** Python, PySide6 (Qt 6), OpenPyXL, fpdf2, pytest, Ruff, GitHub Actions, CLI
 
-**Latest Release:** V1.9.0: PDF Report
+**Latest Release:** V1.10.1: Commercial Comparison Matrix, with sidebar and About fixes
 
 [View Repository](https://github.com/mohamednabel91/supplier-quote-comparison) |
-[Release Notes](https://github.com/mohamednabel91/supplier-quote-comparison/releases/tag/v1.9.0)
+[Release Notes](https://github.com/mohamednabel91/supplier-quote-comparison/releases/tag/v1.10.1)
 
 ---
 
