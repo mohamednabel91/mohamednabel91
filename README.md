@@ -50,20 +50,20 @@ Portfolio website: [mohamed-nabel.pages.dev](https://mohamed-nabel.pages.dev/)
 
 ## Featured Projects
 
-### 01. Integrated Operations Workspace — Web Edition
+### 01. Integrated Operations Workspace - Web Edition
 
 An integrated procurement, finance, and fleet management system covering material requests, approval workflows, purchasing, receiving, financial tracking, and operational reporting.
 
 **Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript, OpenPyXL
 
-**Current Version:** V3.8.1 — Slate & Khaki interface, with a live read-only demo on sample data (no password needed)
+**Current Version:** V3.8.1 - Slate & Khaki interface, with a live read-only demo on sample data (no password needed)
 
 [Open Live Demo](https://mohamednabel91.pythonanywhere.com) |
 [View Project Showcase](https://github.com/mohamednabel91/operations-financial-erp-showcase)
 
 ---
 
-### 02. Integrated Operations Workspace — Desktop Edition
+### 02. Integrated Operations Workspace - Desktop Edition
 
 A Python and SQLite desktop application for petty cash management, procurement expense tracking, invoice processing, fleet maintenance, financial reconciliation, and automated Excel reporting.
 
@@ -71,14 +71,14 @@ Version 4.1.1 moves the app to a new Qt interface with a compiled Windows build,
 
 **Technologies:** Python, PySide6 (Qt 6), SQLite, OpenPyXL, Nuitka, Inno Setup
 
-**Latest Release:** V4.1.1 — Qt Edition, free demo
+**Latest Release:** V4.1.1 - Qt Edition, free demo
 
 [View Project Showcase](https://github.com/mohamednabel91/integrated-operations-workspace-desktop) |
 [Download Demo](https://github.com/mohamednabel91/integrated-operations-workspace-desktop/releases/tag/v4.1.1)
 
 ---
 
-### 03. QR Studio – Desktop QR Code Toolkit
+### 03. QR Studio - Desktop QR Code Toolkit
 
 An open-source Python desktop application for generating,
 customizing, and scanning QR codes, with Excel batch
@@ -99,7 +99,7 @@ processing and command-line support.
 
 **Technologies:** Python, PySide6, OpenCV, OpenPyXL, PyInstaller
 
-**Latest Release:** V1.2.0 — Style Presets
+**Latest Release:** V1.2.0 - Style Presets
 
 **License:** MIT
 
