@@ -56,8 +56,9 @@ An integrated procurement, finance, and fleet management system covering materia
 
 **Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript, OpenPyXL
 
-**Current Version:** V3.8.0 — Slate & Khaki interface
+**Current Version:** V3.8.1 — Slate & Khaki interface, with a live read-only demo on sample data (no password needed)
 
+[Open Live Demo](https://mohamednabel91.pythonanywhere.com) |
 [View Project Showcase](https://github.com/mohamednabel91/operations-financial-erp-showcase)
 
 ---
