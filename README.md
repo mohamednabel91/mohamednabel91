@@ -58,7 +58,7 @@ An integrated procurement, finance, and fleet management system covering materia
 
 **Current Version:** V3.8.3 - mn brand and About links, with a live read-only demo on sample data (no password needed)
 
-[Open Live Demo](https://mohamednabel91.pythonanywhere.com) |
+[Open Live Demo](https://mohamednabel91.pythonanywhere.com/?from=github) |
 [View Project Showcase](https://github.com/mohamednabel91/operations-financial-erp-showcase)
 
 ---
