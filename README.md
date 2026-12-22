@@ -99,12 +99,12 @@ processing and command-line support.
 
 **Technologies:** Python, PySide6, OpenCV, OpenPyXL, PyInstaller
 
-**Latest Release:** V1.2.0 - Style Presets
+**Latest Release:** V1.2.1 - Style Presets and the new About logo
 
 **License:** MIT
 
 [View Repository](https://github.com/mohamednabel91/qr-studio) |
-[Download Windows Release](https://github.com/mohamednabel91/qr-studio/releases/tag/v1.2.0)
+[Download Windows Release](https://github.com/mohamednabel91/qr-studio/releases/tag/v1.2.1)
 
 ---
 
@@ -143,12 +143,12 @@ A free, open-source desktop password generator with a clean Qt interface. It mak
 
 **Technologies:** Python, PySide6 (Qt 6), Nuitka
 
-**Latest Release:** V1.2.0: Passphrase Mode, Windows download with SHA-256 checksums
+**Latest Release:** V1.2.1: Passphrase Mode and the new About logo, Windows download with SHA-256 checksums
 
 **License:** MIT
 
 [View Repository](https://github.com/mohamednabel91/password-studio) |
-[Download Windows Release](https://github.com/mohamednabel91/password-studio/releases/tag/v1.2.0)
+[Download Windows Release](https://github.com/mohamednabel91/password-studio/releases/tag/v1.2.1)
 
 ---
 
