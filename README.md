@@ -192,12 +192,12 @@ A side project away from procurement: a turn-based boss-fight game for the termi
 
 **Technologies:** Python, pytest, Ruff, GitHub Actions
 
-**Latest Release:** V1.0.0 - First release
+**Latest Release:** V1.0.1 - Play again after a win or a loss
 
 **License:** MIT
 
 [View Repository](https://github.com/mohamednabel91/dragon-battle) |
-[Release Notes](https://github.com/mohamednabel91/dragon-battle/releases/tag/v1.0.0)
+[Release Notes](https://github.com/mohamednabel91/dragon-battle/releases/tag/v1.0.1)
 
 ## Open Source Contributions
 
