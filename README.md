@@ -143,12 +143,12 @@ A free, open-source desktop password generator with a clean Qt interface. It mak
 
 **Technologies:** Python, PySide6 (Qt 6), Nuitka
 
-**Latest Release:** V1.2.1: Passphrase Mode and the new About logo, Windows download with SHA-256 checksums
+**Latest Release:** V1.2.2: Passphrase Mode and a clearer About window, Windows download with SHA-256 checksums
 
 **License:** MIT
 
 [View Repository](https://github.com/mohamednabel91/password-studio) |
-[Download Windows Release](https://github.com/mohamednabel91/password-studio/releases/tag/v1.2.1)
+[Download Windows Release](https://github.com/mohamednabel91/password-studio/releases/tag/v1.2.2)
 
 ---
 
@@ -186,8 +186,11 @@ Smaller terminal games and tools are collected in **Python Practice Lab**: Hangm
 
 ## Open Source Contributions
 
-Twelve pull requests merged into the Bite and Trawl developer-tools projects, mostly small GitHub Actions robots written in Python, each with an off switch and offline tests. The upstream repositories are currently unavailable on GitHub, so the merged code is kept in my fork: [mohamednabel91/bite](https://github.com/mohamednabel91/bite).
+Thirteen pull requests merged: twelve into the Bite and Trawl developer-tools projects and one into [ecx](https://github.com/saksham10arora-dotcom/ecx).
 
+The Bite and Trawl ones are mostly small GitHub Actions robots written in Python, each with an off switch and offline tests. Their repositories are currently unavailable on GitHub, so the merged code is kept in my fork: [mohamednabel91/bite](https://github.com/mohamednabel91/bite).
+
+- Unclosed files fix (ecx, [#211](https://github.com/saksham10arora-dotcom/ecx/pull/211)): the usage hook and the doctor script now close every file they open, with two tests that fail on the old code.
 - Rival watch (bite): a weekly robot that checks the latest release of four mutation-testing tools (mutmut, Cosmic Ray, StrykerJS and PIT) and keeps the result on its own branch.
 - Asset librarian (bite): keeps one list of every asset with its source and license, builds `CREDITS.md` from it, and fails a check when the list is stale or an asset is missing.
 - Contributor scout (bite): a weekly robot that counts which languages the people around the three repos write in, so the starter shelf can offer matching tasks.
@@ -201,7 +204,7 @@ Twelve pull requests merged into the Bite and Trawl developer-tools projects, mo
 
 I also found and reported a Windows virtual-environment bug in Bite, which the maintainer fixed.
 
-I'm now contributing to [everything-claude-codex](https://github.com/saksham10arora-dotcom/everything-claude-codex) and fpdf2.
+I'm now contributing to ecx (formerly everything-claude-codex) and fpdf2.
 
 ## Currently Learning
 
