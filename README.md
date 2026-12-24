@@ -184,6 +184,21 @@ Smaller terminal games and tools are collected in **Python Practice Lab**: Hangm
 
 [Explore Practice Lab](https://github.com/mohamednabel91/python-practice-lab)
 
+---
+
+### 08. Dragon Battle
+
+A side project away from procurement: a turn-based boss-fight game for the terminal. Pick one of three heroes, beat three bosses in a row, and choose an upgrade between stages. Bosses show their next move, so each turn is a choice between attacking, healing and defending.
+
+**Technologies:** Python, pytest, Ruff, GitHub Actions
+
+**Latest Release:** V1.0.0 - First release
+
+**License:** MIT
+
+[View Repository](https://github.com/mohamednabel91/dragon-battle) |
+[Release Notes](https://github.com/mohamednabel91/dragon-battle/releases/tag/v1.0.0)
+
 ## Open Source Contributions
 
 Thirteen pull requests merged: twelve into the Bite and Trawl developer-tools projects and one into [ecx](https://github.com/saksham10arora-dotcom/ecx).
