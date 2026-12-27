@@ -201,10 +201,13 @@ A side project away from procurement: a turn-based boss-fight game for the termi
 
 ## Open Source Contributions
 
-Thirteen pull requests merged: twelve into the Bite and Trawl developer-tools projects and one into [ecx](https://github.com/saksham10arora-dotcom/ecx).
+Sixteen pull requests merged: twelve into the Bite and Trawl developer-tools projects, three into [OfinTech Desk](https://github.com/OfinTech/ofinTech-Desk), an open-source workspace for finance and accounting teams, and one into [ecx](https://github.com/saksham10arora-dotcom/ecx).
 
 The Bite and Trawl ones are mostly small GitHub Actions robots written in Python, each with an off switch and offline tests. Their repositories are currently unavailable on GitHub, so the merged code is kept in my fork: [mohamednabel91/bite](https://github.com/mohamednabel91/bite).
 
+- Windows tests in CI (OfinTech Desk, [#283](https://github.com/OfinTech/ofinTech-Desk/pull/283)): the engine's whole test suite now runs on Windows for every pull request. Running it there led to two fixes in the engine: messages of a conversation saved in the same clock tick keep their order, and read-only tools no longer open more database connections than they need.
+- Engine tests on Windows (OfinTech Desk, [#281](https://github.com/OfinTech/ofinTech-Desk/pull/281)): fixed the 11 engine tests that failed on Windows.
+- Arabic figures (OfinTech Desk, [#280](https://github.com/OfinTech/ofinTech-Desk/pull/280)): the check that compares an answer's figures with their source now reads Arabic and Persian digits, and thousand, million and billion written in Arabic.
 - Unclosed files fix (ecx, [#211](https://github.com/saksham10arora-dotcom/ecx/pull/211)): the usage hook and the doctor script now close every file they open, with two tests that fail on the old code.
 - Rival watch (bite): a weekly robot that checks the latest release of four mutation-testing tools (mutmut, Cosmic Ray, StrykerJS and PIT) and keeps the result on its own branch.
 - Asset librarian (bite): keeps one list of every asset with its source and license, builds `CREDITS.md` from it, and fails a check when the list is stale or an asset is missing.
@@ -219,7 +222,7 @@ The Bite and Trawl ones are mostly small GitHub Actions robots written in Python
 
 I also found and reported a Windows virtual-environment bug in Bite, which the maintainer fixed.
 
-I'm now contributing to ecx (formerly everything-claude-codex) and fpdf2.
+I'm now contributing to OfinTech Desk.
 
 ## Currently Learning
 
