@@ -137,7 +137,24 @@ Version 1.8.0 added a desktop app that walks through quotes, conditions and resu
 
 ---
 
-### 05. Password Studio
+### 05. OpenPurchaseKit
+
+Open-source tools for procurement teams that run on your own computer. The first one is an invoice checker: it reads a supplier invoice list in CSV or Excel and reports possible duplicates, the same reference with a different amount or currency, and references that differ only in case, spaces, dashes, slashes or dots. Every row in the report has a reason, so a person can review it and decide.
+
+The project is open to contributors, and code from two of them is already merged.
+
+**Technologies:** Python, OpenPyXL, pytest, Ruff, GitHub Actions, CLI
+
+**Current Version:** V0.2.0, in development
+
+**License:** MIT
+
+[View Repository](https://github.com/mohamednabel91/openpurchasekit) |
+[Contributing Guide](https://github.com/mohamednabel91/openpurchasekit/blob/main/CONTRIBUTING.md)
+
+---
+
+### 06. Password Studio
 
 A free, open-source desktop password generator with a clean Qt interface. It makes random passwords or passphrases of 4 to 10 random words. Passwords are copied to the clipboard and cleared from it automatically, and the Recent list is kept in memory only.
 
@@ -152,7 +169,7 @@ A free, open-source desktop password generator with a clean Qt interface. It mak
 
 ---
 
-### 06. Flower Shop POS & CRM System
+### 07. Flower Shop POS & CRM System
 
 A desktop business application for a made-to-order flower shop: custom floral orders, customer history, one-click reorder, flexible discounts, PDF invoices, and daily and monthly Excel summaries, with a light and a dark theme.
 
@@ -166,7 +183,7 @@ The source code is private. The repository is a showcase with screenshots and de
 
 ---
 
-### 07. Python Learning & Business Automation Projects
+### 08. Python Learning & Business Automation Projects
 
 A collection of practical Python projects and exercises focused on procurement, supply chain logic, modular programming, and business process automation.
 
@@ -186,7 +203,7 @@ Smaller terminal games and tools are collected in **Python Practice Lab**: Hangm
 
 ---
 
-### 08. Dragon Battle
+### 09. Dragon Battle
 
 A side project away from procurement: a turn-based boss-fight game for the terminal. Pick one of three heroes, beat three bosses in a row, and choose an upgrade between stages. Bosses show their next move, so each turn is a choice between attacking, healing and defending.
 
@@ -201,10 +218,11 @@ A side project away from procurement: a turn-based boss-fight game for the termi
 
 ## Open Source Contributions
 
-Sixteen pull requests merged: twelve into the Bite and Trawl developer-tools projects, three into [OfinTech Desk](https://github.com/OfinTech/ofinTech-Desk), an open-source workspace for finance and accounting teams, and one into [ecx](https://github.com/saksham10arora-dotcom/ecx).
+Seventeen pull requests merged: twelve into the Bite and Trawl developer-tools projects, four into [OfinTech Desk](https://github.com/OfinTech/ofinTech-Desk), an open-source workspace for finance and accounting teams, and one into [ecx](https://github.com/saksham10arora-dotcom/ecx).
 
 The Bite and Trawl ones are mostly small GitHub Actions robots written in Python, each with an off switch and offline tests. Their repositories are currently unavailable on GitHub, so the merged code is kept in my fork: [mohamednabel91/bite](https://github.com/mohamednabel91/bite).
 
+- Three-decimal currencies (OfinTech Desk, [#324](https://github.com/OfinTech/ofinTech-Desk/pull/324)): the financial statements, the budget, the ageing, the forecast and the assistant's answers now keep the third decimal of KWD, BHD, JOD and OMR.
 - Windows tests in CI (OfinTech Desk, [#283](https://github.com/OfinTech/ofinTech-Desk/pull/283)): the engine's whole test suite now runs on Windows for every pull request. Running it there led to two fixes in the engine: messages of a conversation saved in the same clock tick keep their order, and read-only tools no longer open more database connections than they need.
 - Engine tests on Windows (OfinTech Desk, [#281](https://github.com/OfinTech/ofinTech-Desk/pull/281)): fixed the 11 engine tests that failed on Windows.
 - Arabic figures (OfinTech Desk, [#280](https://github.com/OfinTech/ofinTech-Desk/pull/280)): the check that compares an answer's figures with their source now reads Arabic and Persian digits, and thousand, million and billion written in Arabic.
