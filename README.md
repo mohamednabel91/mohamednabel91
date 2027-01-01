@@ -52,11 +52,13 @@ Portfolio website: [mohamed-nabel.pages.dev](https://mohamed-nabel.pages.dev/)
 
 ### 01. Integrated Operations Workspace - Web Edition
 
-An integrated procurement, finance, and fleet management system covering material requests, approval workflows, purchasing, receiving, financial tracking, and operational reporting.
+An integrated procurement, finance, and fleet management system covering material requests, supplier quotations, approval workflows, purchasing, receiving, a petty cash fund, and operational reporting.
+
+Version 4.0.0 rebuilt the workflow around seven roles, from the employee who asks for material to the CEO, and added quotations with price comparison, a spending limit, and expense reports. Version 4.1.0 opens it to visitors: pick a role and look around.
 
 **Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript, OpenPyXL
 
-**Current Version:** V3.8.3 - mn brand and About links, with a live read-only demo on sample data (no password needed)
+**Current Version:** V4.1.0 - Public Demo, read-only on sample data (no password needed)
 
 [Open Live Demo](https://mohamednabel91.pythonanywhere.com/?from=github) |
 [View Project Showcase](https://github.com/mohamednabel91/operations-financial-erp-showcase)
