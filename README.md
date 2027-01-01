@@ -58,7 +58,7 @@ Version 4.0.0 rebuilt the workflow around seven roles, from the employee who ask
 
 **Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript, OpenPyXL
 
-**Current Version:** V4.1.0 - Public Demo, read-only on sample data (no password needed)
+**Current Version:** V4.1.1 - Public Demo, read-only on sample data (no password needed)
 
 [Open Live Demo](https://mohamednabel91.pythonanywhere.com/?from=github) |
 [View Project Showcase](https://github.com/mohamednabel91/operations-financial-erp-showcase)
